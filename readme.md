@@ -1,4 +1,4 @@
-# Hello world, 👋🌍
+👋🌍
 I'm Krysta 🧙‍♀️🪩🧠
 ### Creative Design and Thriving Questioner/Coach for CS Technical Founders, Faculty, H-STEAM Students and Wildcards
 
