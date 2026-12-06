@@ -4,9 +4,9 @@ I'm Krysta 👩🏽‍🏫🗺️
 
 I 🧡 problems!
 
-Would you like a **thought partner** **problem-solving collaborator** **strategic questioner** who hangs out with faculty and librarians? I love to hear about your designs and support your visioning process!  I facilitate and collaboration with non-devs using persuasive communication, demos, behavioral modeling, and joyful leadership. 🤝✨
+Would you like a **thought-provoking problem-solving collaborator** on your team? I love to hear about your designs and support your adventure!  I also facilitate collaboration with non-devs using persuasive communication, demos, behavioral modeling, and joyful leadership. 🤝✨
 
-I bring **15+ years of coaching high-achieving CS and STEAM minds**, backed by a **Ph.D. in Rhetoric**, a **B.A. in Philosophy**, and an **a Masters in Education**, to help design-builders make their dreams come true and make time for moar fun (sic). 🤪 
+I bring **20 years of experience working with high-achieving CS and STEAM devs and designers**, backed by a **Ph.D. in Rhetoric**, a **B.A. in Philosophy**, and an **a Masters in Education**, to help design-builders make their dreams come true and make time for moar fun (sic). 🤪 
 
 ---
 
