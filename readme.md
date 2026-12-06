@@ -1,8 +1,8 @@
 👋🌍
-I'm Krysta 🧙‍♀️🪩🧠
+I'm Krysta 👩🏽‍🏫🗺️
 ### Questioner/Coach for Dev Founders, Faculty, H-STEAM Students and Wildcards
 
-I 🧡 problems!  Would you like help working with non-devs? 🧑‍🍳🥖🧑🏾‍⚕️🍵👨🏽🧭
+I 🧡 problems!
 
 Would you like a **thought partner** **problem-solving collaborator** **strategic questioner** who hangs out with faculty and librarians? I love to hear about your designs and support your visioning process!  I facilitate and collaboration with non-devs using persuasive communication, demos, behavioral modeling, and joyful leadership. 🤝✨
 
@@ -36,4 +36,4 @@ human:
   - Reside 45 mins from Beach      # Go bag in my car
   - Attended 10 unis/colleges      # Guilford College, Universidad de Guadalajara CEPE, SUNY at Brockport, Monroe Community College, Nazareth University, Rochester Institute of Technology, SUNY Geneseo, Medaille College, University of South Florida, St. Pete College
 
-I like your problems, you like my communication, and we laugh while getting things done!
+I like your problems, you like my communication, and we laugh while getting things done! (^▽^)(ˊᗜˋ*)
