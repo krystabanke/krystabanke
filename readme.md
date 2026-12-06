@@ -1,6 +1,6 @@
 👋🌍
 I'm Krysta 🧙‍♀️🪩🧠
-### Questioner/Coach for CS Technical Founders, Faculty, H-STEAM Students and Wildcards
+### Questioner/Coach for Dev Founders, Faculty, H-STEAM Students and Wildcards
 
 I 🧡 problems!  Would you like help working with non-devs? 🧑‍🍳🥖🧑🏾‍⚕️🍵👨🏽🧭
 
