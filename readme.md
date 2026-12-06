@@ -2,7 +2,7 @@
 I'm Krysta 🧙‍♀️🪩🧠
 ### Creative Design and Thriving Questioner/Coach for CS Technical Founders, Faculty, H-STEAM Students and Wildcards
 
-I 🧡 problems!  Would you like help working with non-devs? 🧑‍🍳🥖🧑🏾‍⚕️🍵👨🏻‍✈️🧭
+I 🧡 problems!  Would you like help working with non-devs? 🧑‍🍳🥖🧑🏾‍⚕️🍵👨🏽🧭
 
 Would you like a **thought partner** **problem-solving collaborator** **strategic questioner** who hangs out with faculty and librarians? I love to hear about your designs and support your visioning process!  I facilitate and collaboration with non-devs using persuasive communication, demos, behavioral modeling, and joyful leadership. 🤝✨
 
