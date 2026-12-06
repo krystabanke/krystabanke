@@ -35,5 +35,6 @@ human:
   - Treasure Hunter                # Discarded furniture, thrifting, shells, rocks, used books
   - Reside 45 mins from Beach      # Go bag in my car
   - Attended 10 unis/colleges      # Guilford College, Universidad de Guadalajara CEPE, SUNY at Brockport, Monroe Community College, Nazareth University, Rochester Institute of Technology, SUNY Geneseo, Medaille College, University of South Florida, St. Pete College
+###
 
 I like your problems, you like my communication, and we laugh while getting things done! (^▽^)(ˊᗜˋ*)
