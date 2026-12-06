@@ -1,11 +1,12 @@
-# Hello world, I'm Krysta 👋
+# Hello world, 👋🌍
+I'm Krysta 🧙‍♀️🪩🧠
 ### Creative Design and Thriving Questioner/Coach for CS Technical Founders, Faculty, H-STEAM Students and Wildcards
 
-I like your problems!  Would you like help working with non-devs?
+I like your problems!  Would you like help working with non-devs? 🧑‍🍳🥖
 
-Would you like a **thought partner** **problem-solving collaborator** **strategic questioner** who hangs out with faculty and librarians? I love to hear about your designs and support your visioning process and collaboration with non-devs using persuasive communication, demos, behavioral modelling, and leadership in joyful design.
+Would you like a **thought partner** **problem-solving collaborator** **strategic questioner** who hangs out with faculty and librarians? I love to hear about your designs and support your visioning process!  I facilitate and collaboration with non-devs using persuasive communication, demos, behavioral modeling, and joyful leadership. 🤝✨
 
-I bring **15+ years of coaching high-achieving CS and STEAM minds**, backed by a **Ph.D. in Rhetoric**, a **B.A. in Philosophy**, and an **a Masters in Education**, to help design-builders make their dreams come true and make time for moar fun (sic). 
+I bring **15+ years of coaching high-achieving CS and STEAM minds**, backed by a **Ph.D. in Rhetoric**, a **B.A. in Philosophy**, and an **a Masters in Education**, to help design-builders make their dreams come true and make time for moar fun (sic). 🤪 
 
 ---
 
