@@ -32,6 +32,6 @@ human:
   - Latin/World Dancer             # Urban Kiz/Kizz, Bachata, Salsa, Merengue, Rock en Español, Improv 
   - Cat and Dog Coworker           # Fur on my sofa and in my heart
   - Treasure Hunter                # Discarded furniture, thrifting, shells, rocks, used books
-  - Reside 45 Mins From Beach      # Go bag in my car
+  - 15 Mins From The Beach         # Go bag in my car
   - Attended 11 Unis/Colleges      # Guilford College, Universidad de Guadalajara CEPE, SUNY at Brockport, Monroe Community College, Nazareth University, Rochester Institute of Technology, SUNY Geneseo, Medaille College, University of Bulffalo, University of South Florida, St. Pete College
 
