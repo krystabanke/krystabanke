@@ -29,7 +29,7 @@ behavioral_libraries:
   - Design_Thinking_Discovery      # Rapid problem framing & pre-mortem hypothesis testing
 
 human:
-  - Latin/World Dancer             # Urban Kiz/Kizz, Bachata, Salsa, Merengue, Rock en Español, Improv 
+  - Latin/World Dancer             # First on the dance floor, Urban Kiz/Kizz, Bachata, Salsa, Rock en Español
   - Cat and Dog Coworker           # Fur on my sofa and in my heart
   - Treasure Hunter                # Discarded furniture, thrifting, shells, rocks, used books
   - 15 Mins From The Beach         # Go bag in my car
