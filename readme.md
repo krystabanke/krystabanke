@@ -31,7 +31,7 @@ behavioral_libraries:
 human:
   - Latin/World Dancer             # First on the dance floor, Urban Kiz/Kizz, Bachata, Salsa, Rock en Español
   - Cat and Dog Coworker           # Fur on my sofa and in my heart
-  - Treasure Hunter                # Discarded furniture, thrifting, shells, rocks, used books
+  - Treasure Hunter                # Trifting, shells, rocks, used books
   - 15 Mins From The Beach         # Go bag in my car
   - Attended 11 Unis/Colleges      # Guilford College, Universidad de Guadalajara CEPE, SUNY at Brockport, Monroe Community College, Nazareth University, Rochester Institute of Technology, SUNY Geneseo, Medaille College, University of Bulffalo, University of South Florida, St. Pete College
 
