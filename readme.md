@@ -23,6 +23,7 @@ production_history:
   - Program_and_Curriculum_Design  # 0-to-1 discovery sprints, onboarding systems, peer mentorship
 
 behavioral_libraries:
+  - Abductive_Collaboration        # Pragmatic vision developer
   - Self-Determination_Theory      # Autonomy, mastery, and intrinsic motivation architecture
   - Self-Regulated_Learning        # Metacognition, feedback loops, and deep-work execution
   - ICF_and_Appreciative_Coaching  # High-trust 1:1 leadership & lifestyle design
