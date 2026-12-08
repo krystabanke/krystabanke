@@ -1,5 +1,5 @@
 👋🌍
-I'm Krysta 👩🏽‍🏫🗺️⚖️🦖🪩 and I 🧡 problems!
+I'm Krysta 👩🏽‍🏫⚖️🗺️🦖🪩 and I 🧡 problems!
 ### Questioner/Coach for Dev Founders, Faculty, H-STEAM Students, and Wildcards
 I like your challenges, you like my communication, and we laugh while getting things done! (^▽^)(ˊᗜˋ*)
 
