@@ -1,6 +1,9 @@
 👋🌍
 I'm Krysta 👩🏽‍🏫⚖️🗺️🦖🪩 and I 🧡 problems!
-### Questioner/Coach for Dev Founders, Faculty, H-STEAM Students, and Wildcards
+
+My startup is DevAleph
+
+### I'm a Questioner/Coach for Dev Founders, Faculty, H-STEAM Students, and Wildcards
 I like your challenges, you like my communication, and we laugh while getting things done! (^▽^)(ˊᗜˋ*)
 
 Would you like a **thought-provoking problem-loving collaborator** on your team? I love to hear about your designs and support your adventure!  I also facilitate collaboration with non-devs using persuasive communication, demos, behavioral modeling, and joyful leadership. 🤝✨
