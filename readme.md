@@ -24,6 +24,7 @@ production_history:
   - 15_yrs_Honors_CS_Advising      # Coaching analytical, high-achieving builders 
   - Engineering_Communication      # Communicating the benefit of investing in the startup, translating specs for executives & investors
   - Program_and_Curriculum_Design  # 0-to-1 discovery sprints, onboarding systems, peer mentorship
+  - Taught at four Unis/Colleges   # Rochester Institute of Technology, University of South Florida, Empire University, Monroe Community College.
 
 behavioral_libraries:
   - Abductive_Collaboration        # Pragmatic vision developer
